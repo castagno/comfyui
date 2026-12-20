@@ -1,0 +1,15 @@
+[Unit]
+Description=ComfyUI Service
+After=network.target
+
+[Service]
+Type=simple
+User=chloe
+Group=chloe
+WorkingDirectory=/home/chloe/ComfyUI
+ExecStart=/home/chloe/ComfyUI/.venv/bin/python main.py --listen 0.0.0.0 --port 8188
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
