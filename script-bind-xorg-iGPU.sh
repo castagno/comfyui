@@ -3,7 +3,7 @@
 set -euo pipefail
 
 XORG_CONF=/etc/X11/xorg.conf.d/10-bind-xorg-igpu.conf
-IGPU_BUSID="PCI:21:0:0" # AMD iGPU 0000:15:00.0 (Xorg wants decimal)
+IGPU_BUSID="PCI:23:0:0" # AMD iGPU 0000:17:00.0 (Xorg wants decimal)
 
 # pin Xorg (LightDM) to the iGPU
 mkdir -p "$(dirname "$XORG_CONF")"
